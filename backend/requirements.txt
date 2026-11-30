@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+SQLAlchemy
+psycopg2-binary
+geoalchemy2
+alembic
+httpx
+pytest
+ortools
